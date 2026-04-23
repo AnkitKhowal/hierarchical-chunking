@@ -1,0 +1,12 @@
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
+numpy==1.26.4
+
+# macOS-only: handwriting/printed-text OCR via the built-in Vision framework.
+# These will be skipped on non-macOS platforms.
+pyobjc-framework-Vision==10.3 ; sys_platform == 'darwin'
+pyobjc-framework-Quartz==10.3 ; sys_platform == 'darwin'
+
+# Optional: post-OCR spell correction to recover retrieval scores on noisy
+# handwriting. Used by ask_images.py when --spell-correct is passed.
+pyspellchecker==0.8.1
